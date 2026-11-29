@@ -1,0 +1,4 @@
+entryId,studentId,requiredTag,preferredWorkstationId,date,desiredStart,durationMinutes,createdAt,status,promotedBookingId,sampleData
+WL-S001,STU-5011,CAD,LAB-02,2026-11-29,09:00,90,2026-11-29T18:53:14.633556300,WAITING,,true
+WL-S002,STU-5012,MATLAB,,2026-11-29,13:00,120,2026-11-29T19:00:14.634554200,WAITING,,true
+WL-S003,STU-5013,IDE,DEV-01,2026-11-29,13:00,90,2026-11-29T19:08:14.634554200,WAITING,,true
