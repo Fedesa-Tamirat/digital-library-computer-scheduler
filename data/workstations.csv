@@ -1,0 +1,13 @@
+id,category,name,zone,status,hardwareSpec,gpuTier,softwareTags,sampleData
+PC-01,GeneralPc,North Quiet 01,Zone A - Quiet Study,AVAILABLE,Intel i5-13400 / 16GB RAM / 512GB SSD,,Browser;MS Office;MATLAB,true
+PC-02,GeneralPc,North Quiet 02,Zone A - Quiet Study,AVAILABLE,Intel i5-13400 / 16GB RAM / 512GB SSD,,Browser;MS Office;PDF Reader,true
+PC-03,GeneralPc,North Quiet 03,Zone A - Quiet Study,AVAILABLE,Intel i5-13400 / 16GB RAM / 512GB SSD,,Browser;MS Office;SPSS,true
+PC-04,GeneralPc,North Quiet 04,Zone A - Quiet Study,AVAILABLE,Intel i5-13400 / 16GB RAM / 512GB SSD,,Browser;MS Office;LaTeX,true
+LAB-01,SpecializedStation,Engineering Sim 01,Zone B - Engineering Lab,AVAILABLE,Intel i7-14700 / 32GB RAM / 1TB NVMe,RTX 4070 Lab,MATLAB;Simulink;Python IDE,true
+LAB-02,SpecializedStation,CAD Design 02,Zone B - Engineering Lab,AVAILABLE,Intel i7-14700 / 32GB RAM / 1TB NVMe,RTX 4070 Lab,CAD;AutoCAD;SolidWorks,true
+LAB-03,SpecializedStation,Computational 03,Zone B - Engineering Lab,AVAILABLE,Intel i7-14700 / 32GB RAM / 1TB NVMe,RTX 4070 Lab,MATLAB;CAD;ANSYS,true
+LAB-04,SpecializedStation,High-Memory CAD 04,Zone B - Engineering Lab,MAINTENANCE,Intel i9-14900 / 64GB RAM / 2TB NVMe,RTX 4080 Pro,CAD;Blender;MATLAB,true
+DEV-01,SpecializedStation,Java & CS Studio 01,Zone C - CS & Media Studio,AVAILABLE,Ryzen 9 7900 / 32GB RAM / 1TB NVMe,RTX 4060 Studio,IDE;IntelliJ IDEA;VS Code;Java JDK,true
+DEV-02,SpecializedStation,Data & Cloud 02,Zone C - CS & Media Studio,AVAILABLE,Ryzen 9 7900 / 32GB RAM / 1TB NVMe,RTX 4060 Studio,IDE;Python IDE;VS Code;Docker,true
+DEV-03,GeneralPc,CS General 03,Zone C - CS & Media Studio,AVAILABLE,Intel i5-13400 / 16GB RAM / 512GB SSD,,IDE;VS Code;MS Office;Browser,true
+DEV-04,GeneralPc,Media Terminal 04,Zone C - CS & Media Studio,MAINTENANCE,Intel i5-12400 / 16GB RAM / 512GB SSD,,Browser;MS Office;SPSS,true
